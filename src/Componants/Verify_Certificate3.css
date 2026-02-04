@@ -1,0 +1,56 @@
+.btn-verify1 {
+  height: 49px;
+  width: 136px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  background-color: #00ab40;
+  position: relative;
+  top: 20px;
+  left: 82%;
+}
+.qr-code-sccaner {
+  height: 318px;
+  width: 95%;
+  border: 2px dotted gray;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.qr-code-sccaner span {
+  font-weight: 600;
+}
+.btn-Activate-Camera {
+  height: 42px;
+  width: 146px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  background-color: #0e6af4;
+  padding: 0;
+  margin-top: 30px;
+}
+.btn-Search-Certificate1 {
+  height: 54px;
+  width: 428px;
+  border: 2px solid gray;
+  border-radius: 10px;
+  font-size: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+}
+.btn-Scan-QR1 {
+  height: 54px;
+  width: 428px;
+  border: 2px solid green;
+  background-color: #b2eccd;
+  border-radius: 10px;
+  font-size: 20px;
+  margin-top: 20px;
+}

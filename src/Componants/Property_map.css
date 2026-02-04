@@ -1,0 +1,83 @@
+.property-map-main{
+    height: 800px;
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    font-size: 14px;
+    font-weight: 400;
+}
+.btn-Search-location{
+    width: 186px;
+    height: 48px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    color: gray;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.btn-Filter{
+     width: 104px;
+    height: 48px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    background-color: #00AB40;
+    color: white;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.map-container{
+    height: 297px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #EDEDED;
+    font-size: 14px !important;
+    font-weight: 500;
+    line-height: 30px;
+    margin: 30px 0;
+    
+}
+.map-card{
+    height: 121px;
+    width: 390px;
+    border-radius: 10px;
+    border: 2px solid gray;
+    padding: 20px 0 40px 50px;
+    font-size: 11px !important;
+    font-weight: 500;
+}
+.map-certified{
+    width: 90px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #B0FFD4;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.map-small-text{
+    font-size: 9px !important;
+    font-weight: 300;
+    margin-left: 70%;
+}
+.map-pending{
+    width: 90px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #FBF5C1;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

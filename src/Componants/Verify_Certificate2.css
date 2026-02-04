@@ -1,0 +1,106 @@
+.Certificate-Verified-container{
+    height: 728px;
+    width: 100%;
+    border: 2px solid green;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 20px 30px;
+}
+.first-text{
+    font-size: 15px;
+    color: #097133;
+}
+.first-text span{
+    font-size: 13px;
+    font-weight: 300;
+    padding-left: 22px;
+}
+.certificate-details{
+    height: 227px;
+    width: 98%;
+    margin: auto;
+    border: 2px solid gray;
+    border-radius: 7px;
+    background-color: #F4F4F4;
+    padding: 20px 30px;
+}
+.inner-div{
+    height: 100%;
+    width: 65%;
+    text-align: start;
+}
+.certificate-details1{
+    height: 150px;
+    width: 98%;
+    margin: auto;
+    padding: 20px 30px;
+    line-height: 10px;
+}
+.certificate-details1 span{
+    font-weight: 300;
+}
+.right-text{
+    margin-left: 280px;
+}
+.right-text1{
+    margin-left: 337px;
+}
+.right-text2{
+    margin-left: 178px;
+}
+.right-text3{
+    margin-left: 335px;
+}
+.right-text4{
+    margin-left: 213px;
+}
+.certificate-details3{
+    height: 152px;
+    width: 98%;
+    margin: auto;
+    border: 2px solid #1735F4;
+    border-radius: 7px;
+    background-color: #C5DAFE;
+    padding: 20px 30px;
+    line-height: 10px;
+    margin-top: 30px;
+    color: #654FB3;
+
+}
+.right-text5{
+    margin-left: 288px;
+}
+.right-text6{
+    margin-left: 275px;
+}
+.right-text7{
+    margin-left: 290px;
+}
+.certificate-details3 p{
+    font-weight: 300;
+    padding-left: 40px;
+}
+.btn-download-Certificate{
+    width: 425px;
+    height: 42px;
+    background-color: #00AB40;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 10px !important;
+    margin-top: 20px;
+    margin-right: 10px;
+    margin-left: 15px;
+    
+}
+.btn-pdf-report{
+    width: 425px;
+    height: 42px;
+    background-color:#2664E8;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 10px !important;
+    margin-top: 20px;
+}

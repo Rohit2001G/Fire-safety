@@ -1,0 +1,92 @@
+.property-details-container{
+    width: 95%;
+    min-height: 950px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    font-size: 20px;
+    font-weight: 300;
+}
+.property-details-container p{
+    font-size: 20px;
+    width: 500;
+    margin-left: 60px;
+    margin-top: 15px;
+}
+.processofregistration{
+    display: flex;
+    width: 85%;
+    margin: auto;
+    margin-top: 40px;
+}
+.process-cercle1{
+    height: 72px;
+    width: 72px;
+    border-radius: 50%;
+    background-color: #00AB40;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+}
+.process-squre{
+    height: 5px;
+    width: 230px;
+    background-color: #D9D7D7;
+    align-self: center;
+    margin: 0 30px;
+}
+.process-cercle{
+    height: 72px;
+    width: 72px;
+    border-radius: 50%;
+    background-color: #BBB5B5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 700;
+    color: #615B5B;
+}
+.form-container{
+    width: 90%;
+    margin: auto;
+    min-height: 500px;
+}
+.input-property{
+    height: 42px;
+    width: 570px;
+    border-radius: 10px;
+}
+.input-property-address{
+    height: 42px;
+    width: 93%;
+    border-radius: 10px;
+    margin-left: 44px;
+}
+.Property-Address-lable{
+    margin-left: 49px;
+    margin-top: 10px;
+}
+.horizontal-rural3{
+    height: 3px !important;
+    width: 95%;
+    margin: auto;
+    margin-top: 40px;
+}
+.input-owner{
+     height: 42px;
+    width: 330px;
+    border-radius: 10px;
+}
+.btn-upload-document{
+    border-radius: 10px !important;
+    margin-top: 25px;
+    position: relative;
+    left: 972px;
+    padding: 7px 20px;
+}

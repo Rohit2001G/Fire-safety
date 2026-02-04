@@ -1,0 +1,14 @@
+{
+    "users":[
+        {"username" : "rohitbsf1742000@gmail.com",
+        "password" : "123",
+        "role" : "developer"
+    },
+    {
+        "username" : "GuruG",
+        "password" : "Gurug@123",
+        "role" : "manager"
+    }
+
+    ]
+}

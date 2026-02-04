@@ -1,0 +1,174 @@
+.container-property5 {
+  min-height: 800px;
+  width: 85%;
+  margin: auto;
+  margin-top: 20px;
+  font-weight: 300;
+}
+.link-p{
+    color: black;
+}
+.compleate-payment {
+  height: 169px;
+  width: 100%;
+  background-color: #00ab40;
+  border-radius: 10px;
+  margin: 30px 0;
+  font-weight: 700;
+  color: white;
+  padding: 30px;
+}
+.compleate-payment-text {
+  font-size: 30px;
+}
+.body-left {
+  width: 773px;
+  height: 407px;
+  border-radius: 10px;
+}
+.application-id-container {
+  width: 687px;
+  height: 118px;
+  border-radius: 10px;
+  background-color: #dadfdc;
+  display: flex;
+  margin: auto;
+  padding: 20px;
+}
+.application-id-container p span {
+  font-weight: 400;
+  line-height: 35px;
+}
+.property-type-container {
+    width: 687px;
+  height: 118px;
+  border-radius: 10px;
+  background-color: #dadfdc;
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+}
+.property-type-container p span{
+    font-weight: 400;
+  line-height: 35px;
+}
+.body-right{
+width: 420px;
+  height: 490px;
+  border-radius: 10px;
+  font-weight: 300;
+  padding: 20px 30px;
+  line-height: 40px;
+}
+.body-right-p{
+    font-size: 20px !important;
+    font-weight: 500 !important;
+}
+.body-right p{
+    font-size: 18px;
+    font-weight: 300;
+}
+.horizontalrural4{
+    width: 93%;
+    height: 3px !important;
+    margin: auto;
+    margin-top: 20px;
+}
+.revenue-split{
+    width: 314px;
+    height: 108px;
+     border-radius: 10px;
+    border: 2px solid rgb(144, 81, 144);
+    background-color: #E9ECF5;
+    margin: auto;
+    color: #7F69D7;
+    line-height: 10px !important;
+    
+}
+.revenue-split p{
+    font-size: 15px !important;
+    font-weight: 400 !important;
+}
+.btn-pay{
+    height: 46px;
+    width: 314px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 23px;
+
+}
+.Secure-Payment-text{
+    margin-left: 116px;
+}
+.body-left2 {
+  width: 773px;
+  height: 478px;
+  border-radius: 10px;
+  position: relative;
+  top: -40px;
+  font-size: 20px;
+  font-weight: 400;
+  padding: 20px 30px;
+  margin-bottom: 40px;
+}
+.Payment-Gateway-cards{
+    width: 678px;
+    height: 111px;
+    border-radius: 10px;
+    border: 2px solid green;
+    margin: auto;
+    background-color: #E3FBED;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px 20px 40px
+
+}
+.Recommended-text{
+    font-size: 15px;
+    margin-left: 40px;
+}
+.circle-payment{
+    height: 20px;
+    width: 20px;
+    border: 2px solid green;
+    border-radius: 50%;
+    background-color: #008B38;
+    margin-top: 10px;
+}
+.Payment-Gateway-cards2{
+    width: 678px;
+    height: 111px;
+    border-radius: 10px;
+    border: 2px solid gray;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px 20px 40px
+
+}
+.circle-payment2{
+    height: 20px;
+    width: 20px;
+    border: 2px solid gray;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+.Remita-Payment-cards{
+    width: 678px;
+    height: 111px;
+    border-radius: 10px;
+    border: 2px solid #0679FE;
+    margin: auto;
+    background-color:#EBF3FF;
+    padding: 20px ;
+    font-size: 18px;
+    font-weight: 300;
+    color: #013686;
+}
+.email-inpur-property5{
+    height: 58px;
+    width: 680px;
+    border-radius: 10px;
+    margin-left: 10px;
+}

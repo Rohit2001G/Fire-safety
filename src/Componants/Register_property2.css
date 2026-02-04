@@ -1,0 +1,52 @@
+.documents-upload{
+    height: 250px;
+    width: 87%;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 30px;
+    border: 2px solid gray;
+    font-size: 18px;
+    font-weight: 300;
+}
+.document-uplod-inner{
+    width: 95%;
+    height: 140px;
+    border: 2px dotted gray;
+    margin: auto;
+    margin-top: 5px;
+    text-align: center;
+
+}
+.document-uplod-inner-text{
+    font-size: 18px !important;
+    margin: 20px 0 !important;
+}
+.document-uplod-inner-text span{
+    font-weight: 200 !important;
+}
+.button-container{
+    display: flex;
+    justify-content: space-between;
+    width: 87%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.both-button-back{
+    font-size: 18px !important;
+    padding: 9px 25px !important;
+    border-radius: 10px !important;
+    background-color: #D9D9D9;
+    color: black;
+    font-weight: 700;
+
+}
+.both-button-Checklist{
+    font-size: 18px !important;
+    padding: 9px 25px !important;
+    border-radius: 10px !important;
+    background-color: #008B38;
+    color: white;
+    font-weight: 700;
+
+}

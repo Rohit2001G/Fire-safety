@@ -1,0 +1,109 @@
+
+.login-password-container {
+  width: 476px;
+  height: 735px;
+  border: 2px solid gray;
+  border-radius: 24px;
+  margin: auto;
+  margin-top: 60px;
+  margin-bottom: 60px;
+  background-color: white;
+}
+.logo-upper {
+  width: 100%;
+  height: 196px;
+  background-color: #097233;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  text-align: center;
+}
+.mainlogo1 {
+  background-color: white;
+  border-radius: 50%;
+  padding: 8px 13px;
+  margin-top: 25px;
+  margin-left: 0;
+  height: 62px;
+  width: 62px;
+}
+.logo-text {
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  background-color: #097233;
+  line-height: 23px;
+  margin-top: 10px;
+}
+.btn-pass-password1{
+    width: 203px;
+    height: 43px;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-top: 30px;
+    background-color:#F3F4F6;
+    color: #857C7C;
+}
+.btn-pass-otp1{
+    width: 203px;
+    height: 43px;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-top: 30px;
+    background-color: #DBFCE7;
+    color: #008B38;
+    margin-left: 10px;
+}
+.login1-otp{
+    color: #857C7C;
+    text-decoration: none;
+}
+.form-control{
+    border-radius: 10px;
+   
+}
+
+.mail-logo{
+    position: relative;
+    top: 38px;
+    left: -87px;   
+}
+.lock-logo{
+    position: relative;
+    top: 38px;
+    left: -54px;
+}
+.btn-pass-Send-OTP{
+    width: 425px;
+    height: 43px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-top: 10px;
+    background-color: #0525F3;
+    color: #ffffff;
+}
+.btn-pass-login{
+    width: 425px;
+    height: 43px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-top: 20px;
+    background-color: #097133;
+    color: #ffffff;
+}
+.forgot-password{
+    margin-left: 145px;
+    color: #00AB40;
+    margin-top: 20px;
+}
+.account-text{
+    margin-left: 130px;
+    color: #857C7C;
+    margin-top: 20px;
+}
+.btn-pass-Register{
+    width: 425px;
+    height: 43px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-top: 10px;
+}

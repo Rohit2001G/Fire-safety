@@ -1,0 +1,35 @@
+.please-check-container{
+    height: 104px;
+    width: 85%;
+    border: 2px solid blue;
+    margin: auto;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    padding: 20px 50px;
+    background-color: #a9dfef;
+}
+.fire-cards-div{
+    width: 85%;
+    height: 347px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 30px;
+}
+.declare-checkbox{
+    height: 26px;
+    width: 26px;
+    margin-left: 60px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+}
+.label-declare-checkbox{
+    position: relative;
+    top: -5px;
+    margin-left: 15px;
+    font-size: 18px !important;
+}

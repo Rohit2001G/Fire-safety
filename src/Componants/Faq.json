@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What is a Green Energy Certificate (GEC)?",
+    "answer": "A Green Energy Certificate (GEC) represents the environmental attribute of renewable electricity generation. It proves that a specific amount of electricity was generated from renewable sources such as solar, wind, or hydro."
+  },
+  {
+    "id": 2,
+    "question": "How are energy tokens minted in the GEC system?",
+    "answer": "Energy tokens are minted only at the time of renewable energy generation based on verified meter readings. One token represents one unit of renewable energy and includes time, location, and source attributes."
+  },
+  {
+    "id": 3,
+    "question": "Can batteries generate new energy tokens?",
+    "answer": "No. Batteries do not generate energy tokens. They only store and time-shift renewable energy. The original energy token remains linked to the battery charge and discharge events."
+  },
+  {
+    "id": 4,
+    "question": "Is battery-stored renewable energy valid for GEC claims?",
+    "answer": "Yes. Renewable energy stored in batteries can be claimed during discharge hours, provided full traceability to the original generation token is maintained and no double counting occurs."
+  },
+  {
+    "id": 5,
+    "question": "How does the system prevent double counting of energy?",
+    "answer": "Each energy token has a unique ID and can be retired only once. Allocation, storage, and consumption events are recorded immutably to ensure the same unit of energy is not claimed multiple times."
+  },
+  {
+    "id": 6,
+    "question": "How does the GEC system align with Indian REC regulations?",
+    "answer": "The GEC system aligns with CERC REC Regulations by maintaining one-to-one mapping with renewable generation, preventing double benefits, and keeping auditable records for regulatory verification."
+  }
+]

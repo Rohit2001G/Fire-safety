@@ -1,0 +1,22 @@
+.remember-me{
+    height: 15px;
+    width: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.secure-access-container{
+width: 415px;
+height: 63px;
+border-radius: 10px;
+border: 2px solid #D7A85C;
+background-color: #FEFCE8;
+font-size: 12px;
+font-weight: 300;
+margin: auto;
+margin-top: 10px;
+padding: 10px 20px;
+}
+.secure-access-container span{
+    font-size: 13px;
+    font-weight: 400;
+}

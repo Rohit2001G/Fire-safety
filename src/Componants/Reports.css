@@ -1,0 +1,123 @@
+.reports-main-container{
+   height: 1090px;
+    width: 70%;
+    margin: auto;
+}
+.cards-container-report{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+.card1-report{
+    width: 325px;
+    height: 170px;
+    border-radius: 8px;
+    border: 2px solid gray;
+    padding: 30px;
+    font-size: 12px;
+}
+.customer-report{
+    height: 204px;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 400;
+    padding: 20px;
+}
+.customer-report p span{
+    margin-left: 430px;
+}
+.customer-report select{
+    width: 447px;
+    height: 36px;
+    border-radius: 10px;
+    margin-right: 30px;
+}
+.btn-Download-pdf{
+    width: 154px;
+    height: 29px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: #00AB40;
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.btn-Download-Excel{
+    width: 154px;
+    height: 29px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: #626CFF;
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-top: 20px;
+}
+.my-certificats-report{
+    height: 265px;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin: 30px 0 20px 0;
+    padding: 20px;
+    font-size: 12px;
+    font-weight: 400;
+}
+.my-certificats-details{
+    height: 38px;
+    width: 95%;
+    margin-top: 10px;
+    background-color: #EDF6FB;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.my-certificats-details1{
+    height: 38px;
+    width: 95%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.active1{
+    height: 16px;
+    width: 77px;
+    background-color: #E0FFEE;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.my-certificats-report hr{
+    height: 3px;
+    background-color: #000000;
+    margin-top: 3px;
+}
+.Expired{
+    height: 16px;
+    width: 77px;
+    background-color: #FFD4D4;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Pending{
+    height: 16px;
+    width: 77px;
+    background-color: #FBF5C1;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
