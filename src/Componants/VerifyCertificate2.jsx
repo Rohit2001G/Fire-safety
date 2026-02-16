@@ -1,5 +1,5 @@
 import React from "react";
-import "../Componants/Verify_Certificate2.css";
+import "../Componants/VerifyCertificate2.css";
 import { Link } from "react-router-dom";
 import Navbar from "./Navbar";
 import Search from "../Assets/search.svg";

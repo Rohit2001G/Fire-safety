@@ -116,7 +116,7 @@ function Login1() {
               </button>
             
           </form>
-            {/* {error && <p>⚠️ {error}</p>} */}
+            {error && <p>⚠️ {error}</p>}
         </div>
       </div>
     </>

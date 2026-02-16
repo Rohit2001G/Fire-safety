@@ -1,5 +1,5 @@
 import React from "react";
-import "../Componants/Register_property4.css";
+import "../Componants/RegisterProperty4.css";
 import { Link } from "react-router-dom";
 import Navbar from "./Navbar";
 

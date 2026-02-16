@@ -1,7 +1,7 @@
 import React from "react";
-import "../Componants/Verify_Certificate.css";
+import "../Componants/VerifyCertificate.css";
 import { Link } from "react-router-dom";
-import Navbar from "../Componants/Navbar";
+import Navbar from "./Navbar";
 import Search from "../Assets/search.svg";
 
 function Verify_Certificate() {

@@ -1,6 +1,6 @@
 import React from "react";
-import "../Componants/Register_property.css";
-import Navbar from "../Componants/Navbar";
+import "../Componants/RegisterProperty.css";
+import Navbar from "./Navbar";
 import { Link } from "react-router-dom";
 
 function Register_property() {

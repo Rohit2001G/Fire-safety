@@ -1,5 +1,5 @@
 import React from "react";
-import "../Componants/Property_map.css";
+import "../Componants/PropertyMap.css";
 import Navbar from "./Navbar";
 import search from "../Assets/search.svg";
 import filter from "../Assets/filter.svg";

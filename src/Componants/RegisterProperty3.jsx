@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "../Componants/Register_property3.css";
-import Navbar from "../Componants/Navbar";
+import "../Componants/RegisterProperty3.css";
+import Navbar from "./Navbar";
 
 function Register_property3() {
   return (

@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from 'react-router-dom';
 import Navbar from "./Navbar";
-import "../Componants/Register_property5.css";
+import "../Componants/RegisterProperty5.css";
 import arrow from "../Assets/iconsax-arrow-right-01.png";
 import application from "../Assets/application-logo.png";
 import pay from "../Assets/payment-logo.png";

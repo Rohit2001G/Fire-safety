@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "../Componants/Landing_page.css";
+import "../Componants/LandingPage.css";
 import "./Login1";
 import phone from "../Assets/phone.png";
 import mail from "../Assets/mail.png";
@@ -324,7 +324,7 @@ function Landing_page() {
           </div>
           <div className="copyright-text1">
             {" "}
-            <a href="">PrivacyPolicy Terms of Service Accessibility</a>
+            <a href="/">PrivacyPolicy Terms of Service Accessibility</a>
           </div>
         </div>
       </div>
