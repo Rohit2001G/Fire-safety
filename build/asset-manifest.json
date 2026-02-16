@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9c9eb20a.css",
+    "main.js": "/static/js/main.ce642968.js",
+    "static/js/453.d7c19b44.chunk.js": "/static/js/453.d7c19b44.chunk.js",
+    "static/media/fire.png": "/static/media/fire.d65cbb21c8aa1d26ff2f.png",
+    "static/media/mainlogo.svg": "/static/media/mainlogo.7babec8b7f5a3668c2475dcc2ed4996b.svg",
+    "static/media/map.svg": "/static/media/map.65259b4ddded681ef2eb59dee16a4a5d.svg",
+    "index.html": "/index.html",
+    "static/media/filter.svg": "/static/media/filter.16bd7ede9f2a287d53aedf06aa6a99a8.svg",
+    "static/media/report.svg": "/static/media/report.675c44f4b887b8d42f4cfcbab040974a.svg",
+    "static/media/approved.svg": "/static/media/approved.fe7054886363ac57764a11f410efa95f.svg",
+    "static/media/logo1.svg": "/static/media/logo1.e2864ddea4d12122e16a926cc06767b6.svg",
+    "static/media/down-key.svg": "/static/media/down-key.f2961780762e786d16d691d7cab0472d.svg",
+    "static/media/up-key.svg": "/static/media/up-key.fddbb8593e1346fdb88b4371cc5906dd.svg",
+    "static/media/search.svg": "/static/media/search.088eb26506708f95f6895d59cf9c4031.svg",
+    "static/media/payment.svg": "/static/media/payment.0a4b1fad2d4c211889bd4304e85417db.svg",
+    "static/media/pie.svg": "/static/media/pie.ebca4d7c293b9dce6b4ea57a77700632.svg",
+    "main.9c9eb20a.css.map": "/static/css/main.9c9eb20a.css.map",
+    "main.ce642968.js.map": "/static/js/main.ce642968.js.map",
+    "453.d7c19b44.chunk.js.map": "/static/js/453.d7c19b44.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c9eb20a.css",
+    "static/js/main.ce642968.js"
+  ]
+}
