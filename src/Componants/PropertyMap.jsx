@@ -5,7 +5,7 @@ import search from "../Assets/search.svg";
 import filter from "../Assets/filter.svg";
 import map from "../Assets/map.svg";
 
-function Property_map() {
+function PropertyMap() {
   return (
     <>
       <Navbar />
@@ -57,4 +57,4 @@ function Property_map() {
     </>
   );
 }
-export default Property_map;
+export default PropertyMap;
